@@ -142,13 +142,20 @@
     <a href="#top" data-en="Back to top ↑">回到顶部 ↑</a>
   </footer>
   <dialog id="player" aria-labelledby="demo-name">
-    <div class="player-heading">
-      <h2 id="demo-name">
-        <span data-clip="drag-icons" data-en="Choose what stays">拖动图标，决定去留</span>
-        <span data-clip="toggle-icons" data-en="Reveal icons with a click">点一下，临时展开</span>
-        <span data-clip="always-hidden" data-en="Hide rarely used icons">让少用的图标持续隐藏</span>
-        <span data-clip="manage-icons" data-en="Set a section for each app">为每个应用指定分区</span>
-      </h2>
+    <h2 id="demo-name">
+      <span data-clip="drag-icons" data-en="Choose what stays">拖动图标，决定去留</span>
+      <span data-clip="toggle-icons" data-en="Reveal icons with a click">点一下，临时展开</span>
+      <span data-clip="always-hidden" data-en="Hide rarely used icons">让少用的图标持续隐藏</span>
+      <span data-clip="manage-icons" data-en="Set a section for each app">为每个应用指定分区</span>
+    </h2>
+    <div class="player-tools">
+      <button id="zoom" aria-controls="tutorial" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6"/><path class="plus" d="M10 7v6"/>
+        </svg>
+        <span data-en="Zoom in">放大查看</span>
+        <span data-en="Zoom out">还原大小</span>
+      </button>
       <form method="dialog"><button aria-label="关闭 / Close" autofocus><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#close"/></svg></button></form>
     </div>
     <div id="tutorial"></div>

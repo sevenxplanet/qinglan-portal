@@ -10,6 +10,7 @@
   const menu = find('.hamburger');
   const player = find('#player');
   const tutorial = find('#tutorial');
+  const zoom = find('#zoom');
   const demos = [...player.querySelectorAll('[data-clip]')].map((name, index) => {
     const image = new Image();
     image.fetchPriority = 'low';
@@ -17,7 +18,34 @@
   });
   let current = 0;
 
+  function setZoom(expanded, x = .5, y = .5) {
+    zoom.setAttribute('aria-expanded', expanded);
+    tutorial.tabIndex = expanded ? 0 : -1;
+    if (expanded) {
+      // Keep the point the viewer clicked in view, even on a narrow screen.
+      tutorial.scrollLeft = x * tutorial.scrollWidth - tutorial.clientWidth / 2;
+      tutorial.scrollTop = y * tutorial.scrollHeight - tutorial.clientHeight / 2;
+    } else {
+      tutorial.scrollTo(0, 0);
+    }
+  }
+
+  const zoomed = () => zoom.getAttribute('aria-expanded') === 'true';
+  zoom.onclick = () => setZoom(!zoomed());
+  tutorial.addEventListener('click', event => {
+    if (event.target.tagName !== 'IMG') return;
+    const rect = event.target.getBoundingClientRect();
+    setZoom(!zoomed(), (event.clientX - rect.left) / rect.width, (event.clientY - rect.top) / rect.height);
+  });
+  player.addEventListener('cancel', event => {
+    if (zoomed()) {
+      event.preventDefault();
+      setZoom(false);
+    }
+  });
+
   function showDemo(index) {
+    setZoom(false);
     current = (index + demos.length) % demos.length;
     demos.forEach(({ name, caption }, i) => {
       name.setAttribute('aria-hidden', i !== current);
@@ -37,11 +65,13 @@
   find('#previous').onclick = () => showDemo(current - 1);
   find('#next').onclick = () => showDemo(current + 1);
   player.addEventListener('click', event => {
+    if (event.target !== player) return;
     const rect = player.getBoundingClientRect();
-    if (event.target === player && (event.clientX < rect.left || event.clientX > rect.right ||
-        event.clientY < rect.top || event.clientY > rect.bottom)) player.close();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) player.close();
   });
   player.addEventListener('keydown', event => {
+    if (event.target === tutorial && zoomed()) return;
     if (event.key === 'ArrowLeft') showDemo(current - 1);
     if (event.key === 'ArrowRight') showDemo(current + 1);
   });
