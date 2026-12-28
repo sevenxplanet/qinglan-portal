@@ -1,3 +1,4 @@
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -36,7 +37,46 @@ def release(tag="v0.1.0", *, revision="1234abcd", **fields):
     }
 
 
+def notarized_release():
+    item = release("v1.2.3-beta.1", revision=None, prerelease=True, id=2)
+    lines = []
+    for file in item["assets"]:
+        digest = hashlib.sha256(file["name"].encode()).hexdigest()
+        file["digest"] = "sha256:" + digest
+        lines.append(f"{digest}  {file['name']}\n")
+    checksum = asset(item["tag_name"], "SHA256SUMS.txt")
+    checksum["digest"] = "sha256:" + hashlib.sha256("".join(lines).encode()).hexdigest()
+    item["assets"].append(checksum)
+    item["body"] = ("macOS 15+ · Apple Silicon and Intel · SHA256SUMS.txt · "
+                    f"Signed with Developer ID and notarized by Apple. <!-- qinglan-notarized:{checksum['digest']} -->")
+    return item
+
+
 class ReleaseTests(unittest.TestCase):
+    def test_notarization_is_per_version_and_independent_of_asset_order(self):
+        local = release(revision=None, body="macOS 15+ · Apple Silicon and Intel · SHA256SUMS.txt")
+        signed = notarized_release()
+        signed["assets"].reverse()
+        downloads = site.manifest([signed, local])
+        self.assertIs(downloads["notarized"], False)
+        self.assertEqual([r["notarized"] for r in downloads["releases"]], [True, False])
+
+    def test_incomplete_mismatched_or_unrecognized_markers_never_claim_notarization(self):
+        for change in (
+            lambda r: r["assets"].pop(),
+            lambda r: r["assets"].pop(0),
+            lambda r: r["assets"][1].pop("digest"),
+            lambda r: r["assets"][2].update(digest="sha256:" + "0" * 64),
+            lambda r: r["assets"][-1].update(digest="sha256:" + "0" * 64),
+            lambda r: r.update(body="Signed with Developer ID and notarized by Apple."),
+            lambda r: r.update(body="Unrelated text " + r["body"]),
+        ):
+            item = notarized_release()
+            change(item)
+            self.assertNotIn("notarized", site.manifest([item]))
+        other = release("v0.1.2", revision=None, body=notarized_release()["body"])
+        self.assertNotIn("notarized", site.manifest([other]))
+
     def test_circleci_and_plain_packages(self):
         for revision in ("1234abcd", None):
             with self.subTest(revision=revision):

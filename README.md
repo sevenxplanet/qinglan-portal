@@ -27,6 +27,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory dist
 [构建脚本](scripts/build_site.py) 生成 `downloads.json`。没有可用安装包时，清单为 `{}`。有安装包时，顶层默认推荐最新正式版，只有测试版时推荐最新测试版。
 
 - 每个版本包含 `version`、`prerelease`、`releaseUrl` 和 `assets`。若发布了 `SHA256SUMS.txt`，`checksums` 指向该文件。
+- `notarized` 按版本记录 Apple 公证状态。仅当发布说明中的公证标记与两种架构的四个安装包及校验文件的 SHA-256 摘要一致时，网站才显示已公证。保留原有本地签名说明的版本显示未公证，信息不足时显示尚未确认。
 - `assets` 按 `arm64`（Apple Silicon）和 `amd64`（Intel）分组，组内仅列出实际可用的 `dmg` 和 `zip` 下载链接。同一版本不混用不同构建的文件。
 - 顶层 `releases` 数组按发布时间从新到旧列出所有可下载版本，包含推荐版和测试版。移除标签开头的 `v` 后，同一版本优先保留正式版，同类保留最新发布的一条。
 

@@ -62,8 +62,15 @@
     const extras = element('div', '', 'file-links');
     link(extras, current.releaseUrl, copy('版本详情', 'Release details'));
     link(extras, current.checksums, copy('SHA-256 校验和', 'SHA-256 checksums'));
-    panel.append(extras, element('p', copy('安装包采用本地签名，未经 Apple 公证。',
-      'Installers are signed locally and have not been notarized by Apple.')));
+    let status = copy('此版本的 Apple 公证状态尚未确认。', 'Apple notarization is unconfirmed for this version.');
+    if (current.notarized === true) {
+      status = copy('此版本已使用 Developer ID 签名并通过 Apple 公证。',
+        'This version is signed with Developer ID and notarized by Apple.');
+    } else if (current.notarized === false) {
+      status = copy('此版本采用本地签名，未经 Apple 公证。macOS 可能会阻止打开。',
+        'This version is signed locally and has not been notarized by Apple. macOS may block it from opening.');
+    }
+    panel.append(extras, element('p', status));
   }
 
   document.getElementById('language').addEventListener('change', render);

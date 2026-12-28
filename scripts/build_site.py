@@ -1,6 +1,7 @@
 """Build the static QingLan website with a manifest of public installers."""
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -11,6 +12,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "sevenxplanet/qinglan-portal"
+LOCAL_NOTES = "macOS 15+ · Apple Silicon and Intel · SHA256SUMS.txt"
 TAG = re.compile(
     r"v?([0-9]+\.[0-9]+\.[0-9]+)(?:-[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*)?"
 )
@@ -21,6 +23,26 @@ def github_releases(repository):
         "gh", "api", "--paginate", "--slurp", f"repos/{repository}/releases?per_page=100"
     ]))
     return [release for page in pages for release in page]
+
+
+def signing_status(body, version, digests):
+    """Match the publisher's status to the exact set of public installers."""
+    notes = (body or "").strip()
+    if notes == LOCAL_NOTES:
+        return False
+    lines = []
+    for arch in ("arm64", "amd64"):
+        for kind in ("dmg", "zip"):
+            name = f"QingLan-{version}-macos-{arch}.{kind}"
+            digest = digests.get(name)
+            if not re.fullmatch(r"sha256:[0-9a-f]{64}", digest or ""):
+                return None
+            lines.append(f"{digest[7:]}  {name}\n")
+    checksums = "sha256:" + hashlib.sha256("".join(lines).encode("ascii")).hexdigest()
+    expected = f"{LOCAL_NOTES} · Signed with Developer ID and notarized by Apple. <!-- qinglan-notarized:{checksums} -->"
+    if digests.get("SHA256SUMS.txt") == checksums and notes == expected:
+        return True
+    return None
 
 
 def release_entry(release, repository):
@@ -38,6 +60,7 @@ def release_entry(release, repository):
     )
     base = f"https://github.com/{repository}/releases"
     builds = {}
+    digests = {}
     checksums = None
     for asset in release.get("assets", []):
         name = asset["name"]
@@ -46,6 +69,7 @@ def release_entry(release, repository):
         url = asset.get("browser_download_url")
         if url != f"{base}/download/{tag}/{name}":
             continue
+        digests[name] = asset.get("digest")
         if name == "SHA256SUMS.txt":
             checksums = url
         elif package := package_name.fullmatch(name):
@@ -67,12 +91,17 @@ def release_entry(release, repository):
             build == version,
         )
 
+    selected = max(builds, key=coverage)
     entry = {
         "version": version,
         "prerelease": release["prerelease"],
         "releaseUrl": f"{base}/tag/{tag}",
-        "assets": builds[max(builds, key=coverage)],
+        "assets": builds[selected],
     }
+    if selected == version:
+        status = signing_status(release.get("body"), version, digests)
+        if status is not None:
+            entry["notarized"] = status
     if checksums:
         entry["checksums"] = checksums
     return entry
