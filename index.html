@@ -18,7 +18,6 @@
         <a class="brand" href="#top"><img src="portal/QingLan-horizontal-color.svg" alt="QingLan" width="533" height="154"></a>
         <nav id="links">
           <a href="#features" data-en="Features">功能介绍</a>
-          <a href="#guide" data-en="Guide">使用指南</a>
           <a href="#faq" data-en="FAQ">常见问题</a>
         </nav>
         <label class="language">
@@ -38,7 +37,7 @@
         <p><span data-en="QingLan hides the icons you rarely use. ">QingLan 收起不常用的图标，</span><wbr><span data-en="One click brings them back.">需要时一键展开。</span></p>
         <div class="actions">
           <a class="primary" href="#download"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#apple"/></svg><span data-en="Download QingLan">下载 QingLan</span></a>
-        <button class="secondary" type="button" data-demo="drag-icons"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#play"/></svg><span data-en="Watch demo">观看演示</span></button>
+          <button class="secondary" type="button" aria-haspopup="dialog" aria-controls="player"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#play"/></svg><span data-en="Watch demo">观看演示</span></button>
         </div>
         <figure class="comparison">
           <figcaption class="sr-only" data-en="Compare the two menu bars. Click the blue arrows to show or hide the extra icons.">菜单栏整理前后对比，点击下方蓝色双箭头可展开或收起图标。</figcaption>
@@ -94,32 +93,6 @@
       </article>
     </section>
 
-    <section id="guide" class="wrap guide">
-      <h2 data-en="How to use QingLan">使用指南</h2>
-      <div class="guide-list">
-        <article>
-          <h3 data-en="Choose what stays">拖动图标，决定去留</h3>
-          <p data-en="Hold ⌘ Command and drag an icon left of the solid line to hide it. Drag it back to the right of the arrows to keep it visible.">按住 ⌘ Command，把图标拖到实线左侧。想让它重新常驻，就把它拖回双箭头右侧。</p>
-          <button class="text-link" type="button" data-demo="drag-icons"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#play"/></svg><span data-en="Watch demo">观看演示</span></button>
-        </article>
-        <article>
-          <h3 data-en="Reveal icons with a click">点一下，临时展开</h3>
-          <p data-en="Click the double arrows, then open the menu you need. Click again to fold the bar, or let it collapse automatically.">点双箭头，直接打开需要的应用菜单。再点一次就能收起，也可以等它自动折叠。</p>
-          <button class="text-link" type="button" data-demo="toggle-icons"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#play"/></svg><span data-en="Watch demo">观看演示</span></button>
-        </article>
-        <article>
-          <h3 data-en="Hide rarely used icons">让少用的图标持续隐藏</h3>
-          <p data-en="Turn on Always hidden section in General. Option-click the arrows, then Command-drag an icon left of the dashed line. Option-click again to find it.">在「通用」开启「持续隐藏区域」。按住 ⌥ Option 点双箭头，再按住 ⌘ 把图标拖到虚线左侧。以后用 ⌥ 点按即可找回。</p>
-          <button class="text-link" type="button" data-demo="always-hidden"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#play"/></svg><span data-en="Watch demo">观看演示</span></button>
-        </article>
-        <article>
-          <h3 data-en="Set a section for each app">为每个应用指定分区</h3>
-          <p data-en="Right-click the arrows and open Settings → Icons. Pick a section next to the app. QingLan moves the icon when your pointer is idle.">右键点双箭头，打开「偏好设置」中的「图标」。选择应用右侧的分区，鼠标空闲时 QingLan 就会移动图标。</p>
-          <button class="text-link" type="button" data-demo="manage-icons"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#play"/></svg><span data-en="Watch demo">观看演示</span></button>
-        </article>
-      </div>
-    </section>
-
     <section id="faq" class="wrap faq">
       <h2 data-en="Frequently asked questions">常见问题</h2>
       <div>
@@ -154,7 +127,7 @@
           <p data-en="There are no public installers yet.">暂无公开安装包</p>
         </div>
         <div class="download-links">
-          <button type="button" class="text-link" data-demo="drag-icons"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#play"/></svg><span data-en="Watch demo">观看演示</span></button>
+          <button type="button" class="text-link" aria-haspopup="dialog" aria-controls="player"><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#play"/></svg><span data-en="Watch demo">观看演示</span></button>
           <a class="text-link" href="https://github.com/sevenxplanet/qinglan-portal/releases"><span data-en="All releases">所有版本</span><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#out"/></svg></a>
         </div>
         <details class="installation">
@@ -171,11 +144,21 @@
   </footer>
   <dialog id="player" aria-labelledby="demo-name">
     <div class="player-heading">
-      <h2 id="demo-name"></h2>
+      <h2 id="demo-name">
+        <span data-clip="drag-icons" data-en="Choose what stays">拖动图标，决定去留</span>
+        <span data-clip="toggle-icons" data-en="Reveal icons with a click">点一下，临时展开</span>
+        <span data-clip="always-hidden" data-en="Hide rarely used icons">让少用的图标持续隐藏</span>
+        <span data-clip="manage-icons" data-en="Set a section for each app">为每个应用指定分区</span>
+      </h2>
       <form method="dialog"><button aria-label="关闭 / Close" autofocus><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#close"/></svg></button></form>
     </div>
     <div id="tutorial"></div>
-    <p id="demo-text"></p>
+    <p id="demo-text">
+      <span data-en="Hold ⌘ Command and drag an icon left of the solid line to hide it. Drag it back to the right of the arrows to keep it visible.">按住 ⌘ Command，把图标拖到实线左侧。想让它重新常驻，就把它拖回双箭头右侧。</span>
+      <span data-en="Click the double arrows, then open the menu you need. Click again to fold the bar, or let it collapse automatically.">点双箭头，直接打开需要的应用菜单。再点一次就能收起，也可以等它自动折叠。</span>
+      <span data-en="Turn on Always hidden section in General. Option-click the arrows, then Command-drag an icon left of the dashed line. Option-click again to find it.">在「通用」开启「持续隐藏区域」。按住 ⌥ Option 点双箭头，再按住 ⌘ 把图标拖到虚线左侧。以后用 ⌥ 点按即可找回。</span>
+      <span data-en="Right-click the arrows and open Settings → Icons. Pick a section next to the app. QingLan moves the icon when your pointer is idle.">右键点双箭头，打开「偏好设置」中的「图标」。选择应用右侧的分区，鼠标空闲时 QingLan 就会移动图标。</span>
+    </p>
     <div class="player-controls">
       <button id="previous" class="text-link" data-en="Previous">上一个</button>
       <span id="progress"></span>

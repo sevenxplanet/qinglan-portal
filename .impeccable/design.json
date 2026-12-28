@@ -147,7 +147,7 @@
       },
       "headline": {
         "displayName": "章节标题",
-        "purpose": "标明指南、问答和下载区。"
+        "purpose": "标明问答和下载区。"
       },
       "body": {
         "displayName": "正文",
@@ -260,7 +260,7 @@
       "name": "演示链接",
       "kind": "button",
       "refersTo": "text-link",
-      "description": "指南中的次级操作，入口与步骤相邻。",
+      "description": "下载区的次级操作，打开演示。",
       "html": "<button class=\"ds-link\" type=\"button\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" stroke=\"none\" d=\"M5 4.8q0-2.6 2.4-1.3l13 7.2q2.1 1.3 0 2.6l-13 7.2Q5 21.8 5 19.2Z\"/></svg>观看演示</button>",
       "css": ".ds-link{font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;font-size:1rem;font-weight:600;min-height:44px;display:inline-flex;align-items:center;gap:.4em;border:0;background:transparent;cursor:pointer;padding:0;color:var(--link,#0055cb)}.ds-link svg{width:.9em;height:.9em}.ds-link:hover,.ds-link:active{text-decoration:underline}.ds-link:focus-visible{outline:3px solid #2463ce;outline-offset:4px}"
     },

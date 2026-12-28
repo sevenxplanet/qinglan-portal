@@ -10,35 +10,29 @@
   const menu = find('.hamburger');
   const player = find('#player');
   const tutorial = find('#tutorial');
-  const guides = [...document.querySelectorAll('.guide-list article')].map(entry => {
+  const demos = [...player.querySelectorAll('[data-clip]')].map((name, index) => {
     const image = new Image();
     image.fetchPriority = 'low';
-    const name = document.createElement('span');
-    const caption = document.createElement('span');
-    find('#demo-name').append(name);
-    find('#demo-text').append(caption);
-    return { entry, image, name, caption, demo: entry.querySelector('button').dataset.demo };
+    return { image, name, caption: find('#demo-text').children[index] };
   });
   let current = 0;
 
   function showDemo(index) {
-    current = (index + guides.length) % guides.length;
-    guides.forEach(({ name, caption }, i) => {
+    current = (index + demos.length) % demos.length;
+    demos.forEach(({ name, caption }, i) => {
       name.setAttribute('aria-hidden', i !== current);
       caption.setAttribute('aria-hidden', i !== current);
     });
-    find('#progress').textContent = (current + 1) + ' / ' + guides.length;
-    const { image } = guides[current];
+    find('#progress').textContent = (current + 1) + ' / ' + demos.length;
+    const { image } = demos[current];
     if (image.complete && !image.naturalWidth) image.src = image.src; // Retry a failed preload.
     tutorial.replaceChildren(image);
     if (!player.open) player.showModal();
     player.scrollTop = 0;
   }
 
-  document.querySelectorAll('[data-demo]').forEach(button => {
-    button.addEventListener('click', () => {
-      showDemo(guides.findIndex(guide => guide.demo === button.dataset.demo));
-    });
+  document.querySelectorAll('button[aria-controls="player"]').forEach(button => {
+    button.addEventListener('click', () => showDemo(0));
   });
   find('#previous').onclick = () => showDemo(current - 1);
   find('#next').onclick = () => showDemo(current + 1);
@@ -108,11 +102,9 @@
     translated.forEach((element, i) => {
       element.textContent = en() ? element.dataset.en : chinese[i];
     });
-    for (const { entry, image, name, caption, demo } of guides) {
-      name.textContent = entry.querySelector('h3').textContent;
-      caption.textContent = entry.querySelector('p').textContent;
+    for (const { image, name } of demos) {
       image.alt = name.textContent;
-      image.src = 'demos/' + language.value + '/' + demo + '.gif';
+      image.src = 'demos/' + language.value + '/' + name.dataset.clip + '.gif';
     }
     after.querySelectorAll(':scope > div').forEach(el => el.remove());
     for (const source of document.querySelectorAll('.before > div:not(.chevrons)')) {
