@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <strong>简体中文</strong> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <a href="https://sevenxplanet.github.io/qinglan-portal/#download"><strong>下载 QingLan</strong></a> ·
   <a href="https://sevenxplanet.github.io/qinglan-portal/">访问官网</a> ·
   <a href="https://sevenxplanet.github.io/qinglan-portal/#faq">常见问题</a> ·
