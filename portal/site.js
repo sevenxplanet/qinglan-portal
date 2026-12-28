@@ -10,30 +10,38 @@
   const menu = find('.hamburger');
   const player = find('#player');
   const tutorial = find('#tutorial');
-  const guides = [...document.querySelectorAll('.guide-list article')];
+  const guides = [...document.querySelectorAll('.guide-list article')].map(entry => {
+    const image = new Image();
+    image.fetchPriority = 'low';
+    const name = document.createElement('span');
+    const caption = document.createElement('span');
+    find('#demo-name').append(name);
+    find('#demo-text').append(caption);
+    return { entry, image, name, caption, demo: entry.querySelector('button').dataset.demo };
+  });
   let current = 0;
 
   function showDemo(index) {
     current = (index + guides.length) % guides.length;
-    const entry = guides[current];
-    const demo = entry.querySelector('button').dataset.demo;
-    find('#demo-name').textContent = entry.querySelector('h3').textContent;
-    find('#demo-text').textContent = entry.querySelector('p').textContent;
+    guides.forEach(({ name, caption }, i) => {
+      name.setAttribute('aria-hidden', i !== current);
+      caption.setAttribute('aria-hidden', i !== current);
+    });
     find('#progress').textContent = (current + 1) + ' / ' + guides.length;
-    tutorial.alt = find('#demo-name').textContent;
-    tutorial.src = 'demos/' + language.value + '/' + demo + '.gif';
+    const { image } = guides[current];
+    if (image.complete && !image.naturalWidth) image.src = image.src; // Retry a failed preload.
+    tutorial.replaceChildren(image);
     if (!player.open) player.showModal();
     player.scrollTop = 0;
   }
 
   document.querySelectorAll('[data-demo]').forEach(button => {
     button.addEventListener('click', () => {
-      showDemo(guides.findIndex(entry => entry.querySelector('button').dataset.demo === button.dataset.demo));
+      showDemo(guides.findIndex(guide => guide.demo === button.dataset.demo));
     });
   });
   find('#previous').onclick = () => showDemo(current - 1);
   find('#next').onclick = () => showDemo(current + 1);
-  player.addEventListener('close', () => tutorial.removeAttribute('src'));
   player.addEventListener('click', event => {
     const rect = player.getBoundingClientRect();
     if (event.target === player && (event.clientX < rect.left || event.clientX > rect.right ||
@@ -100,6 +108,12 @@
     translated.forEach((element, i) => {
       element.textContent = en() ? element.dataset.en : chinese[i];
     });
+    for (const { entry, image, name, caption, demo } of guides) {
+      name.textContent = entry.querySelector('h3').textContent;
+      caption.textContent = entry.querySelector('p').textContent;
+      image.alt = name.textContent;
+      image.src = 'demos/' + language.value + '/' + demo + '.gif';
+    }
     after.querySelectorAll(':scope > div').forEach(el => el.remove());
     for (const source of document.querySelectorAll('.before > div:not(.chevrons)')) {
       const clone = source.cloneNode(true);
