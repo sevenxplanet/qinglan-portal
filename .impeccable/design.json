@@ -143,7 +143,7 @@
     "typographyMeta": {
       "display": {
         "displayName": "首屏主标题",
-        "purpose": "突出中文主标题，英文按字宽单独调整。"
+        "purpose": "中英文主标题统一使用 700 字重，无描边。"
       },
       "headline": {
         "displayName": "章节标题",
@@ -246,7 +246,7 @@
       "refersTo": "button-primary",
       "description": "首屏主操作，跳至下载区。",
       "html": "<a class=\"ds-button-primary\" href=\"#download\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" d=\"M17.1.6c.1 1.3-.5 2.7-1.3 3.6-.8 1-2.2 1.8-3.5 1.7-.1-1.3.5-2.7 1.3-3.5.8-1 2.2-1.7 3.5-1.8Zm4.4 16.5c-.4 1.3-1 2.4-1.7 3.4-1 1.4-2 3-3.6 2.9-1.5 0-2.1-.9-4-.9s-2.7.9-4.1.9c-1.5.1-2.6-1.5-3.6-3C2.4 17.3.8 11.6 3 8.6 4.1 6.9 5.9 6 7.9 6c1.6 0 3 1 4.2 1 1 0 3-1.2 4.9-1.1 1 .1 3 .4 4.3 2.3-3.8 2.2-3.5 7.1.2 8.9Z\"/></svg>下载 QingLan</a>",
-      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;gap:.52em;font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;font-size:18px;font-weight:600;box-sizing:border-box;cursor:pointer;border:0;border-radius:100px;text-decoration:none;padding:0 1.82em;height:2.62em;background:var(--blue,#0666f5);color:white;box-shadow:0 .52em 1.18em -.4em #0678ff5c;transition:background-color .18s,color .18s}.ds-button-primary svg{width:1em;height:1em;font-size:1.33em}.ds-button-primary:hover,.ds-button-primary:active{background:#004ed4;color:white}.ds-button-primary:focus-visible{outline:3px solid #2463ce;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}"
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;gap:.52em;font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;font-size:clamp(17px,1.25vw,19px);font-weight:600;box-sizing:border-box;cursor:pointer;border:0;border-radius:100px;text-decoration:none;padding:0 1.82em;height:2.9em;background:var(--blue,#0666f5);color:white;box-shadow:0 .52em 1.18em -.4em #0678ff5c;transition:background-color .18s,color .18s}.ds-button-primary svg{width:1em;height:1em;font-size:1.33em}.ds-button-primary:hover,.ds-button-primary:active{background:#004ed4;color:white}.ds-button-primary:focus-visible{outline:3px solid #2463ce;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}"
     },
     {
       "name": "观看演示",
@@ -254,7 +254,7 @@
       "refersTo": "button-secondary",
       "description": "首屏次操作，打开演示。",
       "html": "<button type=\"button\" class=\"ds-button-secondary\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" stroke=\"none\" d=\"M5 4.8q0-2.6 2.4-1.3l13 7.2q2.1 1.3 0 2.6l-13 7.2Q5 21.8 5 19.2Z\"/></svg>观看演示</button>",
-      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;gap:.52em;font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;font-size:18px;font-weight:600;box-sizing:border-box;cursor:pointer;border:0;border-radius:100px;text-decoration:none;padding:0 1.82em;height:2.62em;background:#ffffff38;color:var(--ink,#08132d);box-shadow:inset 0 0 0 1.5px #b2cbed, 0 .4em 1em #6299da14;transition:background-color .18s,color .18s}.ds-button-secondary svg{width:1em;height:1em;font-size:1em}.ds-button-secondary:hover,.ds-button-secondary:active{background:#ffffffb5;color:var(--link,#0055cb)}.ds-button-secondary:focus-visible{outline:3px solid #2463ce;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none}}"
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;gap:.52em;font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;font-size:clamp(17px,1.25vw,19px);font-weight:600;box-sizing:border-box;cursor:pointer;border:0;border-radius:100px;text-decoration:none;padding:0 1.82em;height:2.9em;background:#ffffff38;color:var(--ink,#08132d);box-shadow:inset 0 0 0 1.5px #b2cbed, 0 .4em 1em #6299da14;transition:background-color .18s,color .18s}.ds-button-secondary svg{width:1em;height:1em;font-size:1em}.ds-button-secondary:hover,.ds-button-secondary:active{background:#ffffffb5;color:var(--link,#0055cb)}.ds-button-secondary:focus-visible{outline:3px solid #2463ce;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none}}"
     },
     {
       "name": "演示链接",

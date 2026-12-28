@@ -13,8 +13,8 @@ colors:
   mint: "#aaffeb"
 typography:
   display:
-    fontSize: "5.03em"
-    fontWeight: 800
+    fontSize: "clamp(40px, 4.17vw, 64px)"
+    fontWeight: 700
     lineHeight: 1.2
     letterSpacing: ".012em"
   headline:
@@ -45,13 +45,13 @@ components:
     textColor: "{colors.white}"
     rounded: "{rounded.pill}"
     padding: "0 1.82em"
-    height: "2.62em"
+    height: "2.9em"
   button-secondary:
     backgroundColor: "#ffffff38"
     textColor: "{colors.ink}"
     rounded: "{rounded.pill}"
     padding: "0 1.82em"
-    height: "2.62em"
+    height: "2.9em"
   menu-bar:
     rounded: "{rounded.bar}"
     height: "3.78em"
@@ -84,7 +84,9 @@ QingLan 的公开官网默认使用简体中文，可切换至英文。首屏把
 
 ## Typography
 
-中英文共用系统字体。桌面首屏以 `min(1vw, 16px)` 为字号基准，中文主标题尽量保持一行，英文用 700 字重、略收紧字距（−0.018em）。窄屏按语义分行。教程用短动词句，按键名和分区名沿用应用原文。
+中英文共用系统字体，主标题字重为 700，无描边。桌面中文主标题尽量保持一行，英文略收紧字距（−0.018em）。窄屏按语义分行。宽度不超过 760px 时，主标题字号为 `clamp(32px, 7.7vw, 42px)`。宽度不超过 480px 时，主标题改用 `clamp(32px, 9.24vw, 36px)`。
+
+桌面导航使用 `clamp(15px, 1.11vw, 16px)`，首屏副标题字号为 `clamp(18px, 1.39vw, 21px)`，主次按钮字号为 `clamp(17px, 1.25vw, 19px)`。教程用短动词句，按键名和分区名沿用应用原文。
 
 ## Layout
 

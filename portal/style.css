@@ -50,7 +50,7 @@ header {
 nav, .language, .nav-download, .actions, .primary, .secondary, .text-link {
   display: flex; align-items: center; justify-content: center;
 }
-nav, .language, .nav-download { font-size: clamp(15px, 1.3vw, 20px); font-weight: 600 }
+nav, .language, .nav-download { font-size: clamp(15px, 1.11vw, 16px); font-weight: 600 }
 nav { gap: 2em }
 .language { position: relative; gap: .4em; min-height: 44px }
 .language:hover { color: var(--link) }
@@ -59,7 +59,7 @@ nav { gap: 2em }
 .nav-download, .primary {
   color: white; background: var(--blue); border-radius: 100px;
 }
-.nav-download { padding: .55em 1.5em }
+.nav-download { min-height: 42px; padding: .55em 1.5em }
 .nav-download:hover, .primary:hover { color: white; background: #004ed4 }
 .hamburger { display: none }
 .hero {
@@ -77,19 +77,17 @@ nav { gap: 2em }
 .app-icon img { width: 63%; height: 57%; margin-top: 1%; object-fit: fill }
 h1 {
   margin-top: .48em;
-  font-size: 5.03em;
+  font-size: clamp(40px, 4.17vw, 64px);
   letter-spacing: .012em;
   line-height: 1.2;
-  font-weight: 800;
-  -webkit-text-stroke: .018em;
+  font-weight: 700;
 }
-.hero p { font-size: 2em; margin-top: .35em; color: #3b4963; line-height: 1.5; font-weight: 500 }
+.hero p { font-size: clamp(18px, 1.39vw, 21px); margin-top: .35em; color: #3b4963; line-height: 1.5; font-weight: 500 }
 h1:lang(zh-Hans) span, .hero p:lang(zh-Hans) span { display: inline-block }
-:lang(en) h1 { letter-spacing: -.018em; font-size: 4.95em; font-weight: 700; -webkit-text-stroke: 0 }
-:lang(en) .hero p { font-size: 1.7em }
+:lang(en) h1 { letter-spacing: -.018em }
 .actions { gap: 1.25em; margin-top: 2.26em }
 .primary, .secondary {
-  height: 2.62em; font-size: 1.73em; font-weight: 600;
+  height: 2.9em; font-size: clamp(17px, 1.25vw, 19px); font-weight: 600;
   gap: .52em; padding: 0 1.82em; border-radius: 100px;
 }
 .primary { box-shadow: 0 .52em 1.18em -.4em #0678ff5c }
@@ -203,10 +201,8 @@ dialog::backdrop { background: #09173566; backdrop-filter: blur(8px) }
 }
 @media (max-width: 1000px) {
   .hero { padding-top: 4em }
-  .hero p { font-size: max(18px,2em) }
-  :lang(en) .hero p { font-size: max(18px,1.7em) }
   .actions { margin-top: 3.2em }
-  .primary, .secondary { font-size: 18px; height: 2.8em; padding-inline: 1.5em }
+  .primary, .secondary { padding-inline: 1.5em }
   .comparison { margin-top: 6em }
   .faq { grid-template-columns: 1fr 2.35fr; gap: 4% }
 }
@@ -228,8 +224,8 @@ dialog::backdrop { background: #09173566; backdrop-filter: blur(8px) }
   nav a { padding: .95em }
   .hero { padding: 40px 4% 17vw }
   .app-icon { width: clamp(100px,24vw,128px) }
-  h1, :lang(en) h1 { font-size: clamp(32px,7.7vw,56px); text-wrap: balance; margin: .68em auto 0; line-height: 1.18 }
-  .hero p, :lang(en) .hero p { margin: 1em auto 0; max-width: 90%; font-size: 17px; text-wrap: balance; line-height: 1.6 }
+  h1 { font-size: clamp(32px, 7.7vw, 42px); text-wrap: balance; margin: .68em auto 0; line-height: 1.18 }
+  .hero p { margin: 1em auto 0; max-width: 90%; font-size: 17px; text-wrap: balance; line-height: 1.6 }
   .actions { margin-top: 24px; gap: 10px }
   .primary, .secondary { font-size: clamp(14px,3.85vw,18px); padding: 0 1.2em; height: 3.1em; gap: .36em }
   .comparison { margin-top: 48px; --bar-height: 7.6em }
@@ -258,8 +254,8 @@ dialog::backdrop { background: #09173566; backdrop-filter: blur(8px) }
   footer.wrap { font-size: 13px; gap: 1em; flex-wrap: wrap }
 }
 @media (max-width: 480px) {
-  h1 { max-width: 8em; font-size: 10vw }
-  :lang(en) h1 { font-size: 9vw; max-width: 10em }
+  h1 { max-width: 8em; font-size: clamp(32px, 9.24vw, 36px) }
+  :lang(en) h1 { max-width: 10em }
   .hero p { max-width: 17em }
   .hero:lang(en) p { max-width: 18em }
   :lang(en) .primary, :lang(en) .secondary { font-size: clamp(13px,3.44vw,16px); padding-inline: .94em }
