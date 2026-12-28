@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T03:02:39.468Z",
+  "title": "Design System: QingLan 官网",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "深海军蓝",
+        "canonical": "#08132d",
+        "tonalRamp": [
+          "oklch(15% 0.011 264.4)",
+          "oklch(26% 0.024 264.4)",
+          "oklch(38% 0.039 264.4)",
+          "oklch(50% 0.052 264.4)",
+          "oklch(61% 0.055 264.4)",
+          "oklch(73% 0.039 264.4)",
+          "oklch(85% 0.024 264.4)",
+          "oklch(95% 0.008 264.4)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "灰蓝",
+        "canonical": "#445270",
+        "tonalRamp": [
+          "oklch(15% 0.011 265.0)",
+          "oklch(26% 0.023 265.0)",
+          "oklch(38% 0.038 265.0)",
+          "oklch(50% 0.050 265.0)",
+          "oklch(61% 0.053 265.0)",
+          "oklch(73% 0.038 265.0)",
+          "oklch(85% 0.023 265.0)",
+          "oklch(95% 0.008 265.0)"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "亮蓝",
+        "canonical": "#0666f5",
+        "tonalRamp": [
+          "oklch(15% 0.046 260.5)",
+          "oklch(26% 0.100 260.5)",
+          "oklch(38% 0.164 260.5)",
+          "oklch(50% 0.217 260.5)",
+          "oklch(61% 0.228 260.5)",
+          "oklch(73% 0.164 260.5)",
+          "oklch(85% 0.098 260.5)",
+          "oklch(95% 0.034 260.5)"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "链接蓝",
+        "canonical": "#0055cb",
+        "tonalRamp": [
+          "oklch(15% 0.039 259.8)",
+          "oklch(26% 0.086 259.8)",
+          "oklch(38% 0.141 259.8)",
+          "oklch(50% 0.186 259.8)",
+          "oklch(61% 0.196 259.8)",
+          "oklch(73% 0.141 259.8)",
+          "oklch(85% 0.084 259.8)",
+          "oklch(95% 0.029 259.8)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "分隔线蓝灰",
+        "canonical": "#d9e3f0",
+        "tonalRamp": [
+          "oklch(15% 0.004 254.9)",
+          "oklch(26% 0.009 254.9)",
+          "oklch(38% 0.015 254.9)",
+          "oklch(50% 0.020 254.9)",
+          "oklch(61% 0.021 254.9)",
+          "oklch(73% 0.015 254.9)",
+          "oklch(85% 0.009 254.9)",
+          "oklch(95% 0.003 254.9)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "浅冰蓝",
+        "canonical": "#f1f7ff",
+        "tonalRamp": [
+          "oklch(15% 0.002 255.5)",
+          "oklch(26% 0.005 255.5)",
+          "oklch(38% 0.009 255.5)",
+          "oklch(50% 0.012 255.5)",
+          "oklch(61% 0.012 255.5)",
+          "oklch(73% 0.009 255.5)",
+          "oklch(85% 0.005 255.5)",
+          "oklch(95% 0.002 255.5)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "白色",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(50% 0.000 0.0)",
+          "oklch(61% 0.000 0.0)",
+          "oklch(73% 0.000 0.0)",
+          "oklch(85% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "sky": {
+        "role": "secondary",
+        "displayName": "天蓝",
+        "canonical": "#acd5ff",
+        "tonalRamp": [
+          "oklch(15% 0.015 249.3)",
+          "oklch(26% 0.032 249.3)",
+          "oklch(38% 0.053 249.3)",
+          "oklch(50% 0.069 249.3)",
+          "oklch(61% 0.073 249.3)",
+          "oklch(73% 0.053 249.3)",
+          "oklch(85% 0.031 249.3)",
+          "oklch(95% 0.011 249.3)"
+        ]
+      },
+      "mint": {
+        "role": "secondary",
+        "displayName": "薄荷绿",
+        "canonical": "#aaffeb",
+        "tonalRamp": [
+          "oklch(15% 0.017 177.9)",
+          "oklch(26% 0.038 177.9)",
+          "oklch(38% 0.063 177.9)",
+          "oklch(50% 0.083 177.9)",
+          "oklch(61% 0.087 177.9)",
+          "oklch(73% 0.063 177.9)",
+          "oklch(85% 0.037 177.9)",
+          "oklch(95% 0.013 177.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "首屏主标题",
+        "purpose": "突出中文主标题，英文按字宽单独调整。"
+      },
+      "headline": {
+        "displayName": "章节标题",
+        "purpose": "标明指南、问答和下载区。"
+      },
+      "body": {
+        "displayName": "正文",
+        "purpose": "解释功能、操作及安装步骤。"
+      },
+      "label": {
+        "displayName": "文字链接",
+        "purpose": "用于教程和版本入口。"
+      }
+    },
+    "shadows": [
+      {
+        "name": "app-icon",
+        "value": "0 1.25em 2em -.45em #306fa345, 0 .32em .52em -.24em #17699b38, inset 0 .16em .35em white, inset 0 0 0 .38em #ffffff50, inset 0 -.8em 1.6em #d8e3f847",
+        "purpose": "应用图标的内高光与投影。"
+      },
+      {
+        "name": "button-primary",
+        "value": "0 .52em 1.18em -.4em #0678ff5c",
+        "purpose": "主操作下方的蓝色软阴影。"
+      },
+      {
+        "name": "button-secondary",
+        "value": "inset 0 0 0 1.5px #b2cbed, 0 .4em 1em #6299da14",
+        "purpose": "演示按钮的浅色内描边。"
+      },
+      {
+        "name": "menu-bar",
+        "value": "inset 0 .07em .12em .02em #fff, inset 0 -.32em .95em #e1e9fc5e, 0 .92em 1.55em -.45em #23558e45",
+        "purpose": "两条菜单栏沿用相同高光和投影。"
+      },
+      {
+        "name": "dialog",
+        "value": "0 16px 64px #09214344",
+        "purpose": "将演示与页面区分开。"
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2,.8,.2,1)",
+        "purpose": "图标、双箭头和点线的缓动。"
+      },
+      {
+        "name": "fold",
+        "value": ".5s",
+        "purpose": "应用图标横向收放。"
+      },
+      {
+        "name": "chevrons",
+        "value": ".35s",
+        "purpose": "双箭头翻转。"
+      },
+      {
+        "name": "trails",
+        "value": ".68s",
+        "purpose": "收起时沿点线移动。"
+      },
+      {
+        "name": "reduced",
+        "value": "none",
+        "purpose": "启用减少动态效果时关闭页面过渡与动画。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "min-1601px",
+        "value": "1601px"
+      },
+      {
+        "name": "max-1000px",
+        "value": "1000px"
+      },
+      {
+        "name": "max-760px",
+        "value": "760px"
+      },
+      {
+        "name": "max-480px",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "应用图标",
+      "kind": "custom",
+      "refersTo": "app-icon",
+      "description": "纯白至浅蓝底上保留原版蓝绿双箭头。",
+      "html": "<div class=\"ds-app\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 620\"><title>QingLan</title><defs><linearGradient id=\"ds-upa\" x1=\"0%\" y1=\"100%\" x2=\"100%\" y2=\"0%\"><stop stop-color=\"#00BF9C\"/><stop offset=\"1\" stop-color=\"#43E6C7\"/></linearGradient><linearGradient id=\"ds-loa\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop stop-color=\"#007774\"/><stop offset=\"1\" stop-color=\"#08AA95\"/></linearGradient><linearGradient id=\"ds-upb\" x1=\"0%\" y1=\"100%\" x2=\"100%\" y2=\"0%\"><stop stop-color=\"#1475FA\"/><stop offset=\"1\" stop-color=\"#11C8F6\"/></linearGradient><linearGradient id=\"ds-lob\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop stop-color=\"#0B2B9D\"/><stop offset=\"1\" stop-color=\"#1264F4\"/></linearGradient></defs><g transform=\"translate(-182 -202)\"><g transform=\"translate(0 0)\"><path fill=\"url(#ds-loa)\" d=\"M 245 586 C 221 562 205 540 205 508 C 205 473 222 450 250 422 L 417 255 C 439 233 465 222 500 222 C 536 222 559 240 559 269 C 559 289 549 307 529 327 L 379 477 C 365 491 353 501 340 509 C 336 512 337 516 342 521 L 524 703 C 543 722 551 738 551 758 C 551 787 529 802 495 802 C 463 802 437 791 412 766 L 245 586 Z\"/><path fill=\"url(#ds-upa)\" d=\"M 245 586 C 221 562 205 540 205 508 C 205 473 222 450 250 422 L 417 255 C 439 233 465 222 500 222 C 536 222 559 240 559 269 C 559 289 549 307 529 327 L 379 477 C 365 491 353 501 340 509 C 296 536 216 537 245 586 Z\"/></g><g transform=\"translate(240 0)\"><path fill=\"url(#ds-lob)\" d=\"M 245 586 C 221 562 205 540 205 508 C 205 473 222 450 250 422 L 417 255 C 439 233 465 222 500 222 C 536 222 559 240 559 269 C 559 289 549 307 529 327 L 379 477 C 365 491 353 501 340 509 C 336 512 337 516 342 521 L 524 703 C 543 722 551 738 551 758 C 551 787 529 802 495 802 C 463 802 437 791 412 766 L 245 586 Z\"/><path fill=\"url(#ds-upb)\" d=\"M 245 586 C 221 562 205 540 205 508 C 205 473 222 450 250 422 L 417 255 C 439 233 465 222 500 222 C 536 222 559 240 559 269 C 559 289 549 307 529 327 L 379 477 C 365 491 353 501 340 509 C 296 536 216 537 245 586 Z\"/></g></g></svg></div>",
+      "css": ".ds-app{display:grid;place-items:center;width:12.8em;max-width:100%;font-size:10px;aspect-ratio:1;border-radius:29%;background:linear-gradient(157deg,#fff 5%,#f5f8fe 55%,#dde9fa);box-shadow:0 1.25em 2em -.45em #306fa345, 0 .32em .52em -.24em #17699b38, inset 0 .16em .35em white, inset 0 0 0 .38em #ffffff50, inset 0 -.8em 1.6em #d8e3f847}.ds-app svg{width:63%;height:57%;margin-top:1%}"
+    },
+    {
+      "name": "下载 QingLan",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "首屏主操作，跳至下载区。",
+      "html": "<a class=\"ds-button-primary\" href=\"#download\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" d=\"M17.1.6c.1 1.3-.5 2.7-1.3 3.6-.8 1-2.2 1.8-3.5 1.7-.1-1.3.5-2.7 1.3-3.5.8-1 2.2-1.7 3.5-1.8Zm4.4 16.5c-.4 1.3-1 2.4-1.7 3.4-1 1.4-2 3-3.6 2.9-1.5 0-2.1-.9-4-.9s-2.7.9-4.1.9c-1.5.1-2.6-1.5-3.6-3C2.4 17.3.8 11.6 3 8.6 4.1 6.9 5.9 6 7.9 6c1.6 0 3 1 4.2 1 1 0 3-1.2 4.9-1.1 1 .1 3 .4 4.3 2.3-3.8 2.2-3.5 7.1.2 8.9Z\"/></svg>下载 QingLan</a>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;gap:.52em;font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;font-size:18px;font-weight:600;box-sizing:border-box;cursor:pointer;border:0;border-radius:100px;text-decoration:none;padding:0 1.82em;height:2.62em;background:var(--blue,#0666f5);color:white;box-shadow:0 .52em 1.18em -.4em #0678ff5c;transition:background-color .18s,color .18s}.ds-button-primary svg{width:1em;height:1em;font-size:1.33em}.ds-button-primary:hover,.ds-button-primary:active{background:#004ed4;color:white}.ds-button-primary:focus-visible{outline:3px solid #2463ce;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}"
+    },
+    {
+      "name": "观看演示",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "首屏次操作，打开演示。",
+      "html": "<button type=\"button\" class=\"ds-button-secondary\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" stroke=\"none\" d=\"M5 4.8q0-2.6 2.4-1.3l13 7.2q2.1 1.3 0 2.6l-13 7.2Q5 21.8 5 19.2Z\"/></svg>观看演示</button>",
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;gap:.52em;font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;font-size:18px;font-weight:600;box-sizing:border-box;cursor:pointer;border:0;border-radius:100px;text-decoration:none;padding:0 1.82em;height:2.62em;background:#ffffff38;color:var(--ink,#08132d);box-shadow:inset 0 0 0 1.5px #b2cbed, 0 .4em 1em #6299da14;transition:background-color .18s,color .18s}.ds-button-secondary svg{width:1em;height:1em;font-size:1em}.ds-button-secondary:hover,.ds-button-secondary:active{background:#ffffffb5;color:var(--link,#0055cb)}.ds-button-secondary:focus-visible{outline:3px solid #2463ce;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none}}"
+    },
+    {
+      "name": "演示链接",
+      "kind": "button",
+      "refersTo": "text-link",
+      "description": "指南中的次级操作，入口与步骤相邻。",
+      "html": "<button class=\"ds-link\" type=\"button\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" stroke=\"none\" d=\"M5 4.8q0-2.6 2.4-1.3l13 7.2q2.1 1.3 0 2.6l-13 7.2Q5 21.8 5 19.2Z\"/></svg>观看演示</button>",
+      "css": ".ds-link{font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;font-size:1rem;font-weight:600;min-height:44px;display:inline-flex;align-items:center;gap:.4em;border:0;background:transparent;cursor:pointer;padding:0;color:var(--link,#0055cb)}.ds-link svg{width:.9em;height:.9em}.ds-link:hover,.ds-link:active{text-decoration:underline}.ds-link:focus-visible{outline:3px solid #2463ce;outline-offset:4px}"
+    },
+    {
+      "name": "常见问题",
+      "kind": "custom",
+      "refersTo": "faq",
+      "description": "展开问题时，标题变蓝且箭头翻转。",
+      "html": "<details class=\"ds-faq\"><summary>如何选择适合我的安装包？<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"m5 9 7 7 7-7\"/></svg></summary><p>打开苹果菜单中的「关于本机」。看到 Apple M 系列芯片时选 Apple Silicon，看到 Intel 处理器时选 Intel。两种版本都需要 macOS 15 或更高版本。</p></details>",
+      "css": ".ds-faq{font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;border-bottom:1px solid var(--rule,#d9e3f0);padding:1.3em 0;color:var(--ink,#08132d)}.ds-faq summary{display:flex;justify-content:space-between;align-items:center;gap:1em;cursor:pointer;font-size:18px;font-weight:600}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary:hover,.ds-faq summary:active,.ds-faq[open] summary{color:var(--link,#0055cb)}.ds-faq[open] svg{transform:rotate(180deg)}.ds-faq p{margin:.65em 0 0;color:var(--muted,#445270);line-height:1.75}.ds-faq summary:focus-visible{outline:3px solid #2463ce;outline-offset:4px}.ds-faq svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}"
+    },
+    {
+      "name": "菜单栏对比",
+      "kind": "custom",
+      "refersTo": "menu-bar",
+      "description": "上栏为参照，点下栏双箭头展开或收起图标。",
+      "html": "<div class=\"ds-compare\"><div class=\"ds-bar\"><span class=\"ds-finder\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" d=\"M17.1.6c.1 1.3-.5 2.7-1.3 3.6-.8 1-2.2 1.8-3.5 1.7-.1-1.3.5-2.7 1.3-3.5.8-1 2.2-1.7 3.5-1.8Zm4.4 16.5c-.4 1.3-1 2.4-1.7 3.4-1 1.4-2 3-3.6 2.9-1.5 0-2.1-.9-4-.9s-2.7.9-4.1.9c-1.5.1-2.6-1.5-3.6-3C2.4 17.3.8 11.6 3 8.6 4.1 6.9 5.9 6 7.9 6c1.6 0 3 1 4.2 1 1 0 3-1.2 4.9-1.1 1 .1 3 .4 4.3 2.3-3.8 2.2-3.5 7.1.2 8.9Z\"/></svg></span><span class=\"ds-apps\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M6 19a4.8 4.8 0 0 1-.6-9.55A6.9 6.9 0 0 1 18.55 9 5 5 0 0 1 18 19Z\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"13.5\" rx=\"1.5\"/><path d=\"M8 21h8M12 17.5V21\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M2 12a10 10 0 0 1 18-5l2 3M17 10h5V5M22 13a10 10 0 0 1-18 4l-2-3M7 14H2v5\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M2 15v-3a10 10 0 0 1 20 0v3\"/><rect x=\"2\" y=\"12\" width=\"5\" height=\"9\" rx=\"2.5\" fill=\"currentColor\"/><rect x=\"17\" y=\"12\" width=\"5\" height=\"9\" rx=\"2.5\" fill=\"currentColor\"/></svg></span><span class=\"ds-before\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path stroke-width=\"4\" d=\"m10 5-7 7 7 7M21 5l-7 7 7 7\"/></svg></span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path stroke=\"none\" fill=\"currentColor\" d=\"M0 7a17.1 17.1 0 0 1 24 0l-2.4 2.6a13.8 13.8 0 0 0-19.2 0Zm4 4.2a11.4 11.4 0 0 1 16 0l-2.5 2.6a8 8 0 0 0-11 0Zm4 4.3a5.8 5.8 0 0 1 8 0L12 20Z\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 32 20\"><rect x=\"1\" y=\"2.5\" width=\"26.5\" height=\"15\" rx=\"3.5\"/><rect x=\"3.5\" y=\"5\" width=\"21.5\" height=\"10\" rx=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M30.5 8.5v3\"/></svg></div><svg class=\"ds-trails\" aria-hidden=\"true\" viewBox=\"0 0 206 46\"><path d=\"M16 0C16 29 129 17 129 46\"/><path d=\"M42 0C42 29 129 17 129 46\"/><path d=\"M68 0C68 29 129 17 129 46\"/><path d=\"M94 0C94 29 129 17 129 46\"/></svg><div class=\"ds-bar\"><span class=\"ds-finder\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" d=\"M17.1.6c.1 1.3-.5 2.7-1.3 3.6-.8 1-2.2 1.8-3.5 1.7-.1-1.3.5-2.7 1.3-3.5.8-1 2.2-1.7 3.5-1.8Zm4.4 16.5c-.4 1.3-1 2.4-1.7 3.4-1 1.4-2 3-3.6 2.9-1.5 0-2.1-.9-4-.9s-2.7.9-4.1.9c-1.5.1-2.6-1.5-3.6-3C2.4 17.3.8 11.6 3 8.6 4.1 6.9 5.9 6 7.9 6c1.6 0 3 1 4.2 1 1 0 3-1.2 4.9-1.1 1 .1 3 .4 4.3 2.3-3.8 2.2-3.5 7.1.2 8.9Z\"/></svg></span><span class=\"ds-apps\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M6 19a4.8 4.8 0 0 1-.6-9.55A6.9 6.9 0 0 1 18.55 9 5 5 0 0 1 18 19Z\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"13.5\" rx=\"1.5\"/><path d=\"M8 21h8M12 17.5V21\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M2 12a10 10 0 0 1 18-5l2 3M17 10h5V5M22 13a10 10 0 0 1-18 4l-2-3M7 14H2v5\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M2 15v-3a10 10 0 0 1 20 0v3\"/><rect x=\"2\" y=\"12\" width=\"5\" height=\"9\" rx=\"2.5\" fill=\"currentColor\"/><rect x=\"17\" y=\"12\" width=\"5\" height=\"9\" rx=\"2.5\" fill=\"currentColor\"/></svg></span><details><summary aria-label=\"展开或收起应用图标\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path stroke-width=\"4\" d=\"m10 5-7 7 7 7M21 5l-7 7 7 7\"/></svg></summary></details><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path stroke=\"none\" fill=\"currentColor\" d=\"M0 7a17.1 17.1 0 0 1 24 0l-2.4 2.6a13.8 13.8 0 0 0-19.2 0Zm4 4.2a11.4 11.4 0 0 1 16 0l-2.5 2.6a8 8 0 0 0-11 0Zm4 4.3a5.8 5.8 0 0 1 8 0L12 20Z\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 32 20\"><rect x=\"1\" y=\"2.5\" width=\"26.5\" height=\"15\" rx=\"3.5\"/><rect x=\"3.5\" y=\"5\" width=\"21.5\" height=\"10\" rx=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M30.5 8.5v3\"/></svg></div></div>",
+      "css": ".ds-compare{padding:18px 8px;background:linear-gradient(115deg,#d4edff,#f6faff,#e0fbf7);color:#060b19;font-size:14px}.ds-bar{display:flex;align-items:center;gap:12px;border-radius:14px;padding:0 10px;height:44px;background:linear-gradient(168deg,#ffffffaa,#f4f7ffab 50%,#ffffff9e),#d1dff34d;box-shadow:inset 0 .07em .12em .02em #fff, inset 0 -.32em .95em #e1e9fc5e, 0 .92em 1.55em -.45em #23558e45;backdrop-filter:blur(18px)}.ds-bar svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.ds-finder{margin-right:auto;stroke:none}.ds-finder svg{stroke:none}.ds-apps{display:flex;gap:12px}.ds-trails{width:206px;display:block;margin-left:auto;margin-right:2px;stroke:#587798;stroke-dasharray:1 4;stroke-linecap:round;fill:none}.ds-before,.ds-bar summary{display:grid;place-items:center;width:44px;height:44px}.ds-bar summary{cursor:pointer;color:var(--blue,#0666f5)}.ds-bar summary::-webkit-details-marker{display:none}.ds-bar summary:hover,.ds-bar summary:active,.ds-bar summary:focus-visible{background:#3484ff22;border-radius:8px}.ds-bar summary:focus-visible{outline:3px solid #2463ce;outline-offset:4px}.ds-bar details[open] svg{transform:rotateY(180deg)}.ds-compare:has(details[open]) .ds-trails,.ds-bar:has(details:not([open])) .ds-apps{visibility:hidden}"
+    }
+  ],
+  "narrative": {
+    "northStar": "给 Mac 菜单栏留点空白",
+    "overview": "QingLan 的公开官网默认使用简体中文，可切换至英文。首屏把同一条 Mac 菜单栏上下排列。访客点一下蓝色双箭头，就能看到应用图标占用了多少空间。",
+    "keyCharacteristics": [
+      "白色应用图标承托薄荷绿与钴蓝双箭头。",
+      "浅蓝和薄荷绿从两侧淡入，中央留给深色标题。",
+      "两条半透明菜单栏之间，点线从应用图标汇向折叠按钮。"
+    ],
+    "rules": [],
+    "dos": [
+      "Do 保持两栏中的系统图标可见，让留白变化一目了然。",
+      "Do 切换语言后同步更新按钮名称、说明和教程。"
+    ],
+    "donts": [
+      "Don't 用风景照片、壁纸或插画填满背景。",
+      "Don't 用截图代替可操作的双箭头、语言选择器或下载按钮。"
+    ]
+  }
+}

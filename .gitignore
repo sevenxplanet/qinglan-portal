@@ -1,0 +1,9 @@
+dist/
+__pycache__/
+.DS_Store
+.impeccable/build/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/config.local.json
+.impeccable/config.json
+.impeccable/surfaces/

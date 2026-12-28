@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="620" viewBox="0 0 640 620">
+<title>QingLan</title>
+<defs><linearGradient id="upa" x1="0%" y1="100%" x2="100%" y2="0%"><stop stop-color="#00BF9C"/><stop offset="1" stop-color="#43E6C7"/></linearGradient><linearGradient id="loa" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#007774"/><stop offset="1" stop-color="#08AA95"/></linearGradient><linearGradient id="upb" x1="0%" y1="100%" x2="100%" y2="0%"><stop stop-color="#1475FA"/><stop offset="1" stop-color="#11C8F6"/></linearGradient><linearGradient id="lob" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0B2B9D"/><stop offset="1" stop-color="#1264F4"/></linearGradient></defs>
+<g transform="translate(-182 -202)">
+<g transform="translate(0 0)">
+ <path fill="url(#loa)" d="M 245 586 C 221 562 205 540 205 508 C 205 473 222 450 250 422 L 417 255 C 439 233 465 222 500 222 C 536 222 559 240 559 269 C 559 289 549 307 529 327 L 379 477 C 365 491 353 501 340 509 C 336 512 337 516 342 521 L 524 703 C 543 722 551 738 551 758 C 551 787 529 802 495 802 C 463 802 437 791 412 766 L 245 586 Z"/>
+ <path fill="url(#upa)" d="M 245 586 C 221 562 205 540 205 508 C 205 473 222 450 250 422 L 417 255 C 439 233 465 222 500 222 C 536 222 559 240 559 269 C 559 289 549 307 529 327 L 379 477 C 365 491 353 501 340 509 C 296 536 216 537 245 586 Z"/>
+</g>
+<g transform="translate(240 0)">
+ <path fill="url(#lob)" d="M 245 586 C 221 562 205 540 205 508 C 205 473 222 450 250 422 L 417 255 C 439 233 465 222 500 222 C 536 222 559 240 559 269 C 559 289 549 307 529 327 L 379 477 C 365 491 353 501 340 509 C 336 512 337 516 342 521 L 524 703 C 543 722 551 738 551 758 C 551 787 529 802 495 802 C 463 802 437 791 412 766 L 245 586 Z"/>
+ <path fill="url(#upb)" d="M 245 586 C 221 562 205 540 205 508 C 205 473 222 450 250 422 L 417 255 C 439 233 465 222 500 222 C 536 222 559 240 559 269 C 559 289 549 307 529 327 L 379 477 C 365 491 353 501 340 509 C 296 536 216 537 245 586 Z"/>
+</g>
+</g>
+
+</svg>
