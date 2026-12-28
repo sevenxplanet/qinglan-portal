@@ -178,8 +178,6 @@ details[open] summary .icon { transform: rotate(180deg) }
 .package-links .text-link { padding: .65em 1.25em; border-radius: 3em; background: white }
 .package-links .text-link:first-child { background: var(--blue); color: white }
 .file-links { margin-top: .9rem }
-.installation { margin-top: 1.2em; border-top: 1px solid var(--rule); border-bottom: none; text-align: left; padding-bottom: 0 }
-.installation summary { font-size: 1.05rem }
 footer.wrap { display: flex; gap: 2rem; padding-block: 2em; font-size: .95rem; color: var(--muted) }
 footer span { margin-right: auto }
 dialog { width: min(940px,94vw); padding: clamp(16px,2vw,32px); border: 0; border-radius: 24px; color: var(--ink); max-height: 92dvh; box-shadow: 0 16px 64px #09214344 }
@@ -250,7 +248,6 @@ dialog::backdrop { background: #09173566; backdrop-filter: blur(8px) }
   .package { flex-wrap: wrap; gap: .6rem }
   .package strong { font-size: 1.05em }
   .package-links .text-link { padding-inline: 1em; font-size: .94em }
-  .installation { margin-top: .65em }
   footer.wrap { font-size: 13px; gap: 1em; flex-wrap: wrap }
 }
 @media (max-width: 480px) {

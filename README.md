@@ -1,34 +1,52 @@
-# QingLan 官网
+<h1 align="center">
+  <img src="portal/QingLan-mark-color.svg" width="80" alt=""><br>
+  QingLan
+</h1>
 
-QingLan 是一款适用于 macOS 15 及以上版本的菜单栏管理工具。按住 ⌘ 拖动图标即可调整常驻位置，点双箭头可展开或收起隐藏区。
+<p align="center">
+  <strong>给 Mac 菜单栏留点空白</strong><br>
+  QingLan 帮你收起菜单栏里不常用的图标。需要时，点一下双箭头就能展开。
+</p>
 
-[访问官网](https://sevenxplanet.github.io/qinglan-portal/) · [下载与历史版本](https://github.com/sevenxplanet/qinglan-portal/releases) · [问题反馈](https://github.com/sevenxplanet/qinglan-portal/issues)
+<p align="center">
+  <a href="https://sevenxplanet.github.io/qinglan-portal/#download"><strong>下载 QingLan</strong></a> ·
+  <a href="https://sevenxplanet.github.io/qinglan-portal/">访问官网</a> ·
+  <a href="https://sevenxplanet.github.io/qinglan-portal/#faq">常见问题</a> ·
+  <a href="https://github.com/sevenxplanet/qinglan-portal/releases">所有版本</a>
+</p>
 
-## 本地预览与测试
+<p align="center">
+  <img src="demos/zh-Hans/drag-icons.gif" width="840" alt="按住 Command 把月亮图标拖到实线左侧，点双箭头收起。再次展开并把图标拖回双箭头右侧，收起后它依然可见。">
+</p>
 
-网站使用静态 HTML、CSS 和 JavaScript。用 Python 3.12 在仓库根目录运行以下命令，打开 [本地预览](http://localhost:8000/)。
+## 整理菜单栏
 
-```sh
-python -m unittest discover -s tests -v
-python scripts/build_site.py
-python -m http.server 8000 --bind 127.0.0.1 --directory dist
-```
+点双箭头展开菜单栏，按住 <kbd>⌘ Command</kbd> 拖动图标，就能决定它什么时候出现。
 
-默认构建完全离线，重新生成 `dist/`，下载清单为空。要预览有安装包的页面，将本仓库 GitHub Releases API 响应数组保存为 `releases.json`，再用 `python scripts/build_site.py --releases releases.json` 构建。
+| 使用频率 | 把图标拖到 | 如何查看 |
+| --- | --- | --- |
+| 经常用 | 双箭头右侧 | 始终可见 |
+| 偶尔用 | 实线左侧，有虚线时放在两线之间 | 点双箭头展开 |
+| 很少用 | 虚线左侧 | 按住 <kbd>⌥ Option</kbd> 点双箭头 |
 
-## 发布到 GitHub Pages
+右键点双箭头，打开「偏好设置…」，可以按自己的习惯调整菜单栏。
 
-首次部署时，在 **Settings → Pages → Source** 选择 **GitHub Actions**。[Deploy QingLan Portal](.github/workflows/pages.yml) 在推送到 `main`、收到 `release-published` 仓库事件或手动运行时触发。工作流测试并构建 `main` 上的站点，读取本仓库的公开版本，仅发布 `dist/`。
+- **持续隐藏**　在「通用」中开启「持续隐藏区域」，按住 <kbd>⌥ Option</kbd> 点双箭头就能看到虚线。放在虚线左侧的图标，平时展开菜单栏时也会保持隐藏。
+- **自动收起**　默认 10 秒后收起。鼠标停在菜单栏上或菜单还开着时，QingLan 会等你用完。你可以在「通用」里调整等待时间或选择「从不」。
+- **按应用整理**　在「图标」中为每个应用指定分区，还能决定新图标出现时直接显示、隐藏，还是先询问你。
 
-手动新增、修改或撤回 Release 后，请在 **Actions → Deploy QingLan Portal → Run workflow** 重新部署，以刷新下载链接。
+## 下载与安装
 
-## 下载清单
+QingLan 支持 **macOS 15 或更高版本**，适用于 Apple Silicon 和 Intel Mac。
 
-[构建脚本](scripts/build_site.py) 生成 `downloads.json`。没有可用安装包时，清单为 `{}`。有安装包时，顶层默认推荐最新正式版，只有测试版时推荐最新测试版。
+1. 打开苹果菜单 →「关于本机」。如果看到 Apple M 系列芯片，在[官网下载区](https://sevenxplanet.github.io/qinglan-portal/#download)选择 **Apple Silicon**（`arm64`），看到 Intel 处理器则选择 **Intel**（`amd64`）。
+2. 打开 DMG 或解压 ZIP，把 `QingLan.app` 拖入「应用程序」。
+3. 打开 QingLan，在屏幕顶部的菜单栏找到双箭头，就可以开始整理了。
 
-- 每个版本包含 `version`、`prerelease`、`releaseUrl` 和 `assets`。若发布了 `SHA256SUMS.txt`，`checksums` 指向该文件。
-- `notarized` 按版本记录 Apple 公证状态。仅当发布说明中的公证标记与两种架构的四个安装包及校验文件的 SHA-256 摘要一致时，网站才显示已公证。保留原有本地签名说明的版本显示未公证，信息不足时显示尚未确认。
-- `assets` 按 `arm64`（Apple Silicon）和 `amd64`（Intel）分组，组内仅列出实际可用的 `dmg` 和 `zip` 下载链接。同一版本不混用不同构建的文件。
-- 顶层 `releases` 数组按发布时间从新到旧列出所有可下载版本，包含推荐版和测试版。移除标签开头的 `v` 后，同一版本优先保留正式版，同类保留最新发布的一条。
+下载区会标明所选版本的签名和 Apple 公证状态。macOS 可能会阻止打开未经公证的版本。
 
-安装包命名示例为 `QingLan-1.2.3-macos-arm64.dmg` 和 `QingLan-1.2.3-beta.1-macos-amd64.zip`。构建脚本也兼容版本号后带 8 位提交哈希的旧版安装包。
+## 权限与帮助
+
+按住 <kbd>⌘</kbd> 手动拖动图标无需授权。如果希望 QingLan 按应用自动移动图标或恢复分区，请在「偏好设置…」→「通用」中点「设置权限…」，为 QingLan 开启辅助功能权限。
+
+找不到双箭头，或有图标无法移动？请查看[常见问题](https://sevenxplanet.github.io/qinglan-portal/#faq)。也欢迎[反馈问题或建议](https://github.com/sevenxplanet/qinglan-portal/issues)，遇到故障时请附上 macOS 和 QingLan 的版本号。
