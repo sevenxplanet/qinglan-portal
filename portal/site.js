@@ -126,6 +126,31 @@
     setFoldLabel();
   });
 
+  const preview = find('#guide-preview');
+  const guideToggle = find('#guide-toggle');
+  const modes = document.querySelectorAll('[data-guide-mode]');
+
+  function showGuideMode(mode) {
+    preview.dataset.mode = mode;
+    modes.forEach(button => button.setAttribute('aria-pressed', button.dataset.guideMode === mode));
+    const folded = mode === 'folded';
+    guideToggle.setAttribute('aria-expanded', !folded);
+    guideToggle.setAttribute('aria-label', en() ? (folded ? 'Expand icons' : 'Collapse icons') :
+      (folded ? '展开图标' : '折叠图标'));
+    const status = {
+      folded: en() ? 'Only E and F are visible.' : '已折叠，仅显示 E 和 F。',
+      expanded: en() ? 'C, D, E and F are visible.' : '已展开，显示 C、D、E 和 F。',
+      all: en() ? 'All six icons are visible.' : '已显示全部六个图标。'
+    };
+    find('#guide-status').textContent = status[mode];
+  }
+  modes.forEach(button => button.addEventListener('click', () => showGuideMode(button.dataset.guideMode)));
+  guideToggle.addEventListener('click', event => {
+    const mode = preview.dataset.mode;
+    if (event.altKey) showGuideMode(mode === 'all' ? 'expanded' : 'all');
+    else showGuideMode(mode === 'folded' ? 'expanded' : 'folded');
+  });
+
   function localize() {
     document.documentElement.lang = language.value;
     document.title = en() ? 'QingLan · Menu bar manager for Mac' : title;
@@ -143,6 +168,7 @@
       after.insertBefore(clone, source.matches('.system') ? null : fold);
     }
     setFoldLabel();
+    showGuideMode(preview.dataset.mode);
     requestAnimationFrame(drawRoutes);
   }
   try {

@@ -17,6 +17,7 @@
       <header>
         <a class="brand" href="#top"><img src="portal/QingLan-horizontal-color.svg" alt="QingLan" width="533" height="154"></a>
         <nav id="links">
+          <a href="#guide" data-en="Sections">分区说明</a>
           <a href="#features" data-en="Features">功能介绍</a>
           <a href="#faq" data-en="FAQ">常见问题</a>
         </nav>
@@ -74,22 +75,92 @@
       </section>
     </div>
 
+    <section id="guide" class="wrap guide" aria-labelledby="guide-title">
+      <h2 id="guide-title" data-en="Menu Bar Sections">菜单栏图标分区说明</h2>
+      <p class="guide-method">
+        <span><span data-en="Hold">按住</span> <kbd>⌘</kbd> <span data-en="and drag an icon to another section.">键，将图标拖至相应分区。</span></span>
+        <span data-en="With Three Finger Drag enabled, you can drag without holding ⌘.">启用「三指拖移」后，也可用三指拖动。</span>
+      </p>
+
+      <figure class="guide-map">
+        <figcaption class="sr-only" data-en="A and B are to the left of the dashed line. C and D are between the dashed and solid lines. E and F are to the right of the arrows.">A、B 位于虚线左侧，C、D 位于虚线与实线之间，E、F 位于双箭头右侧。</figcaption>
+        <div class="guide-zone">
+          <div class="guide-pair"><span>A</span><span>B</span></div>
+          <strong data-en="Always Hidden">固定隐藏</strong>
+          <span><span data-en="Visible only with ">「显示全部」</span><span data-en="Show All">时才可见</span></span>
+        </div>
+        <div class="guide-marker">
+          <span class="guide-label" data-en="Dashed">虚线</span>
+          <i class="guide-divider dashed"></i>
+        </div>
+        <div class="guide-zone">
+          <div class="guide-pair"><span>C</span><span>D</span></div>
+          <strong data-en="Hidden">普通隐藏</strong>
+          <span data-en="Visible when expanded">展开时显示，折叠时隐藏</span>
+        </div>
+        <div class="guide-marker">
+          <span class="guide-label" data-en="Solid">实线</span>
+          <i class="guide-divider"></i>
+        </div>
+        <div class="guide-marker">
+          <span class="guide-label" data-en="Arrows">双箭头</span>
+          <svg class="icon" aria-hidden="true"><use href="portal/icons.svg#fold"/></svg>
+        </div>
+        <div class="guide-zone">
+          <div class="guide-pair"><span>E</span><span>F</span></div>
+          <strong data-en="Always Visible">固定显示</strong>
+          <span data-en="Visible in every state">展开或折叠时均可见</span>
+        </div>
+      </figure>
+
+      <div class="guide-tools">
+        <h3 id="preview-title" data-en="Menu Bar Preview">菜单栏状态预览</h3>
+        <div class="guide-modes" role="group" aria-labelledby="preview-title">
+          <button type="button" data-guide-mode="folded" aria-pressed="true" data-en="Collapse">折叠</button>
+          <button type="button" data-guide-mode="expanded" aria-pressed="false" data-en="Expand">展开</button>
+          <button type="button" data-guide-mode="all" aria-pressed="false" data-en="Show All">显示全部</button>
+        </div>
+      </div>
+      <div id="guide-preview" data-mode="folded">
+        <div class="guide-menus" aria-hidden="true">
+          <svg class="icon"><use href="portal/icons.svg#apple"/></svg>
+          <b data-en="Finder">访达</b><span data-en="File">文件</span><span data-en="Edit">编辑</span>
+        </div>
+        <div class="guide-pair guide-always-hidden" aria-hidden="true"><span>A</span><span>B</span><i class="guide-divider dashed"></i></div>
+        <div class="guide-pair guide-hidden" aria-hidden="true"><span>C</span><span>D</span><i class="guide-divider"></i></div>
+        <button id="guide-toggle" type="button" aria-expanded="false" aria-label="展开图标" aria-describedby="guide-tip">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5l6 7-6 7"/><path d="M14 5l6 7-6 7"/></svg>
+        </button>
+        <div class="guide-pair" aria-hidden="true"><span>E</span><span>F</span></div>
+        <div class="guide-system" aria-hidden="true">
+          <svg class="icon"><use href="portal/icons.svg#wifi"/></svg>
+          <svg class="icon"><use href="portal/icons.svg#battery"/></svg>
+          <time>10:24</time>
+        </div>
+      </div>
+      <p id="guide-tip">
+        <span data-en="Click the arrows to show or hide icons.">点按双箭头可展开或折叠图标。</span>
+        <span><span data-en="Hold">按住</span> <kbd>⌥</kbd> <span data-en="and click the arrows to show all icons.">键点按双箭头可显示全部图标。</span></span>
+      </p>
+      <span class="sr-only" role="status" id="guide-status"></span>
+    </section>
+
     <section id="features" class="wrap features" aria-labelledby="feature-title">
       <h2 class="sr-only" id="feature-title" data-en="Features">功能介绍</h2>
       <article>
         <svg class="icon " aria-hidden="true"><use href="portal/icons.svg#fold"/></svg>
         <h3 data-en="One-click access">一键展开</h3>
-        <p data-en="Keep your essentials in place. Click the arrows to bring the rest into view.">常用图标留在原位。需要其他应用时，点一下双箭头就能看到。</p>
+        <p data-en="Click the arrows to reveal hidden icons. Your most frequently used icons stay in place.">点按双箭头即可查看普通隐藏区的图标，常用图标始终保留在原位。</p>
       </article>
       <article>
         <svg class="icon " aria-hidden="true"><use href="portal/icons.svg#layers"/></svg>
         <h3 data-en="Three sections">三种分区</h3>
-        <p data-en="Choose Visible, Hidden or Always hidden. You can decide where each new icon goes as it appears.">可见、隐藏、持续隐藏，按使用频率安排。新图标也可以逐个询问。</p>
+        <p data-en="Assign each app to a section. QingLan can also ask where to place new icons as they appear.">可为每个应用指定分区，也可在新图标出现时逐一选择所属分区。</p>
       </article>
       <article>
         <svg class="icon " aria-hidden="true"><use href="portal/icons.svg#clock"/></svg>
         <h3 data-en="Automatic folding">自动折叠</h3>
-        <p data-en="The bar folds after 10 seconds by default. QingLan waits while you hover or have a menu open.">默认 10 秒后收起。鼠标还在菜单栏上，或菜单没关时，QingLan 会等你用完。</p>
+        <p data-en="Icons collapse after 10 seconds by default. The timer pauses while the pointer is over the menu bar or a menu is open.">默认在 10 秒后自动折叠。指针停留在菜单栏或菜单打开时，QingLan 会暂缓折叠。</p>
       </article>
     </section>
 
@@ -145,7 +216,7 @@
     <h2 id="demo-name">
       <span data-clip="drag-icons" data-en="Choose what stays">拖动图标，决定去留</span>
       <span data-clip="toggle-icons" data-en="Reveal icons with a click">点一下，临时展开</span>
-      <span data-clip="always-hidden" data-en="Hide rarely used icons">让少用的图标持续隐藏</span>
+      <span data-clip="always-hidden" data-en="Use the Always Hidden section">使用固定隐藏区</span>
       <span data-clip="manage-icons" data-en="Set a section for each app">为每个应用指定分区</span>
     </h2>
     <div class="player-tools">
@@ -162,7 +233,7 @@
     <p id="demo-text">
       <span data-en="Hold ⌘ Command and drag an icon left of the solid line to hide it. Drag it back to the right of the arrows to keep it visible.">按住 ⌘ Command，把图标拖到实线左侧。想让它重新常驻，就把它拖回双箭头右侧。</span>
       <span data-en="Click the double arrows, then open the menu you need. Click again to fold the bar, or let it collapse automatically.">点双箭头，直接打开需要的应用菜单。再点一次就能收起，也可以等它自动折叠。</span>
-      <span data-en="Turn on Always hidden section in General. Option-click the arrows, then Command-drag an icon left of the dashed line. Option-click again to find it.">在「通用」开启「持续隐藏区域」。按住 ⌥ Option 点双箭头，再按住 ⌘ 把图标拖到虚线左侧。以后用 ⌥ 点按即可找回。</span>
+      <span data-en="Enable the Always Hidden section in General. Option-click the arrows, then Command-drag an icon to the left of the dashed line. To see it again, Option-click the arrows.">在「通用」中启用「固定隐藏区」。按住 ⌥ 键点按双箭头，再按住 ⌘ 键将图标拖至虚线左侧。需要查看时，按住 ⌥ 键点按双箭头即可。</span>
       <span data-en="Right-click the arrows and open Settings → Icons. Set Focus to Hidden. When the pointer is idle, the moon moves left of the solid line.">右键点双箭头，打开「偏好设置…」→「图标」。把 Focus 设为「普通隐藏」，鼠标停下后，月亮图标会移到实线左侧。</span>
     </p>
     <div class="player-controls">
