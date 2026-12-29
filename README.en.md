@@ -37,6 +37,7 @@ Right-click the double arrow and choose **Settings…** to customize how QingLan
 
 - **Keep icons hidden.** In **General**, turn on **Always hidden section**. Hold <kbd>⌥ Option</kbd> and click the double arrow to reveal the dashed line. Icons to its left stay hidden when you expand the bar with a regular click.
 - **Hide icons automatically.** QingLan waits 10 seconds by default. If your pointer is over the menu bar or a menu is open, it waits until you’re done. Go to **General → Hide icons again** to change the delay or choose **Never**.
+- **Launch at login.** Turn on **General → Launch at login** to start QingLan in the menu bar without opening Settings. You can choose separately whether Settings opens when you start QingLan manually.
 - **Organize by app.** In **Icons**, choose a section for each app. You can also tell QingLan to show new icons, hide them, or ask you each time.
 
 ## Download and install
