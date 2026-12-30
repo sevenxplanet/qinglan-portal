@@ -79,7 +79,7 @@
       <h2 id="guide-title" data-en="Menu Bar Sections">菜单栏图标分区说明</h2>
       <p class="guide-method">
         <span><span data-en="Hold">按住</span> <kbd>⌘</kbd> <span data-en="and drag an icon to another section.">键，将图标拖至相应分区。</span></span>
-        <span data-en="With Three Finger Drag enabled, you can drag without holding ⌘.">启用「三指拖移」后，也可用三指拖动。</span>
+        <span data-en="Enable Three Finger Drag and grant QingLan Accessibility access to drag without ⌘.">开启「三指拖移」并授予 QingLan 辅助功能权限后，可直接用三指拖动。</span>
       </p>
 
       <figure class="guide-map">
@@ -177,7 +177,12 @@
         </details>
         <details>
           <summary><span data-en="Do I need Accessibility access?">一定要授予辅助功能权限吗？</span><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#down"/></svg></summary>
-          <p data-en="You can Command-drag icons without granting access. Automatic moves and restoring sections require Accessibility access. Choose Allow Access in General to enable it.">按住 ⌘ 手动拖动图标时无需授权。自动移动图标和恢复分区需要辅助功能权限，可以在「通用」中点「设置权限…」开启。</p>
+          <p data-en="You can Command-drag icons without granting access. To move icons automatically, restore sections or drag with three fingers, click Allow Access… in General and grant QingLan Accessibility access.">按住 ⌘ 手动拖动图标无需授权。要自动移动图标、恢复分区或使用三指拖动，请在「通用」中点「设置权限…」，为 QingLan 开启辅助功能权限。</p>
+          <p data-en="Starting with v0.1.7, QingLan uses the same self-signed certificate for each release. Quit QingLan and replace the app in its original location. When upgrading from v0.1.6 or earlier, you may need to grant Accessibility access once more.">从 v0.1.7 起，官网版沿用同一张自签证书。请退出 QingLan 后在原位置替换应用。从 v0.1.6 或更早版本升级时，macOS 可能要求重新授予一次辅助功能权限。</p>
+        </details>
+        <details>
+          <summary><span data-en="Do I need Input Monitoring for three-finger drag?">三指拖动需要开启输入监控吗？</span><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#down"/></svg></summary>
+          <p data-en="If three-finger drag works, leave Input Monitoring off. First enable Three Finger Drag in macOS Trackpad Options and in QingLan. If General suggests Input Monitoring because gesture detection failed, you can click Request Access… next to Input Monitoring in Permissions.">三指拖动正常时，无需开启输入监控。请先在 macOS「触控板选项」中开启「三指拖移」，并在 QingLan「通用」中开启三指拖动。若手势监听无法启动，且「通用」提示开启输入监控，可在「权限」中点「输入监控」旁的「申请权限…」。</p>
         </details>
         <details>
           <summary><span data-en="What if the notch covers the arrows?">双箭头被刘海挡住了怎么办？</span><svg class="icon " aria-hidden="true"><use href="portal/icons.svg#down"/></svg></summary>

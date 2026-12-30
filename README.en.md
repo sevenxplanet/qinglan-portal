@@ -50,12 +50,16 @@ QingLan runs on Apple silicon and Intel Macs with **macOS 15 or later**.
 
 The download page shows the signing and Apple notarization status of the selected version. macOS may block versions that Apple hasn’t notarized.
 
+Starting with v0.1.7, QingLan uses the same self-signed certificate for each release. Quit QingLan and replace the app in its original location. When upgrading from v0.1.6 or earlier, you may need to grant Accessibility access once more.
+
 Starting with v0.1.6, QingLan silently checks for stable releases at launch and every six hours. A red dot on the menu bar arrow and **Settings → About** indicates an update. Right-click the arrow, choose **About QingLan**, then click **Download Update**. The dot disappears once QingLan verifies the installer and saves it in Downloads.
 
 On v0.1.5, right-click the arrow and choose **Check for Updates…** to get the new version. For earlier versions, download the latest installer from the website.
 
 ## Permissions and help
 
-You can drag icons while holding <kbd>⌘</kbd> without granting any permissions. To let QingLan move icons automatically or restore their sections, open **Settings… → General**, click **Allow Access…**, and grant QingLan Accessibility access.
+You can drag icons while holding <kbd>⌘</kbd> without granting any permissions. To move icons automatically, restore sections or drag with three fingers, open **Settings… → General**, click **Allow Access…**, and grant QingLan Accessibility access.
+
+If three-finger drag works, you can leave Input Monitoring off. If gesture detection fails and **General** suggests Input Monitoring, open **Permissions** and click **Request Access…** next to **Input Monitoring**.
 
 Can’t find the double arrow or move an icon? Check the [FAQ](https://sevenxplanet.github.io/qinglan-portal/#faq). You can also [report a problem or suggest a feature](https://github.com/sevenxplanet/qinglan-portal/issues). For bug reports, please include your macOS and QingLan versions.
