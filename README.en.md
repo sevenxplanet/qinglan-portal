@@ -50,6 +50,8 @@ QingLan runs on Apple silicon and Intel Macs with **macOS 15 or later**.
 
 The download page shows the signing and Apple notarization status of the selected version. macOS may block versions that Apple hasn’t notarized.
 
+Starting with v0.1.5, right-click the double arrow and choose **Check for Updates…**, or check from **Settings → About**. Click **Download Update** to get the installer for your Mac. QingLan verifies the file and saves it in Downloads. If you have an earlier version, first install v0.1.5 or later from the website.
+
 ## Permissions and help
 
 You can drag icons while holding <kbd>⌘</kbd> without granting any permissions. To let QingLan move icons automatically or restore their sections, open **Settings… → General**, click **Allow Access…**, and grant QingLan Accessibility access.
