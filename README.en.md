@@ -50,7 +50,9 @@ QingLan runs on Apple silicon and Intel Macs with **macOS 15 or later**.
 
 The download page shows the signing and Apple notarization status of the selected version. macOS may block versions that Apple hasn’t notarized.
 
-Starting with v0.1.5, right-click the double arrow and choose **Check for Updates…**, or check from **Settings → About**. Click **Download Update** to get the installer for your Mac. QingLan verifies the file and saves it in Downloads. If you have an earlier version, first install v0.1.5 or later from the website.
+Starting with v0.1.6, QingLan silently checks for stable releases at launch and every six hours. A red dot on the menu bar arrow and **Settings → About** indicates an update. Right-click the arrow, choose **About QingLan**, then click **Download Update**. The dot disappears once QingLan verifies the installer and saves it in Downloads.
+
+On v0.1.5, right-click the arrow and choose **Check for Updates…** to get the new version. For earlier versions, download the latest installer from the website.
 
 ## Permissions and help
 
